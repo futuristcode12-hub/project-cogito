@@ -1,0 +1,20 @@
+{
+  "name": "project-cogito",
+  "version": "1.0.0",
+  "description": "Website for Project Cogito - Championing Human Thought",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "philosophy",
+    "critical-thinking",
+    "education"
+  ],
+  "author": "Manzi Muhoza Victor",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
